@@ -1,0 +1,40 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(244, 220, 245);
+    color:azure;
+}
+h1 {
+    color:rgb(215, 196, 255);
+}
+a{
+    color:darkgrey;
+    text-decoration: none;
+}
+a:hover{
+    color:rgb(0, 255, 72)
+}
+ul>li{
+    color:aquamarine;
+    font-weight:bold;
+}
+h1+p{
+   background-color: rgb(95, 112, 168); 
+   padding: 30px;
+   border-radius: 5px;
+   ul li:hover {
+     color: rgb(12, 211, 82);
+   }
+}
+ul li:nth-child(3){
+    background-color:coral;
+}
+ul li::before{
+    content:"🚀";
+}
+a::after{
+    content:"🌌";
+}
+p::first-letter{
+    font-size:200% ;
+    color:brown;
+}
